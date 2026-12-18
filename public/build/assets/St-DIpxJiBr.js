@@ -1,0 +1,1 @@
+import{C as e,L as t,_ as n,l as r,p as i,z as a}from"./renderer-BT4VYYaP.js";import{a as o}from"./app-BfMZkQjE.js";var s=n({__name:`St`,props:{v:{},kind:{},text:{}},setup(n){let s=n,c=r(()=>s.text??o(s.kind||`status`,s.v||``));return(r,o)=>(e(),i(`span`,{class:t([`badge`,`s-`+(n.v||`belum`)])},a(c.value),3))}});export{s as t};
