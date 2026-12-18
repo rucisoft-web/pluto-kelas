@@ -1,5 +1,7 @@
 # Pluto Kelas v1.3
 
+> **Instalasi dari GitHub lewat Terminal cPanel:** lihat [INSTALASI-DARI-GITHUB.md](INSTALASI-DARI-GITHUB.md).
+
 Pengelolaan sesi kelas berbasis Pluto Media untuk SD, SMP, SMA, dan SMK: dashboard web (Laravel 13 + Vue 3/TypeScript) dan aplikasi IFP offline (PWA) dengan sinkronisasi idempoten.
 
 - Panduan pemasangan di cPanel: **PANDUAN-INSTALASI.md**
