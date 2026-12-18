@@ -1,0 +1,22 @@
+{
+    "name": "pluto/katalog",
+    "version": "2025.1.0",
+    "description": "Katalog bersama ekosistem Pluto: jenjang, kelas, fase, kurikulum, dan mata pelajaran sesuai struktur kurikulum resmi Kemendikdasmen.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "Pluto\\Katalog\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Pluto\\Katalog\\Laravel\\KatalogServiceProvider"
+            ]
+        }
+    }
+}

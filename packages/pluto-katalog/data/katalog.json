@@ -1,0 +1,2465 @@
+{
+ "format": "pluto-katalog",
+ "versi_data": "2025.1",
+ "kurikulum": {
+  "kode": "KURNAS",
+  "nama": "Kurikulum Nasional (Kurikulum Merdeka)"
+ },
+ "versi_kurikulum": [
+  {
+   "kode": "KM-2025",
+   "nama": "Kurikulum Merdeka sesuai Permendikdasmen 13/2025",
+   "berlaku_mulai": "2025-07-15",
+   "dasar_hukum": [
+    "Permendikbudristek Nomor 12 Tahun 2024",
+    "Permendikdasmen Nomor 13 Tahun 2025"
+   ],
+   "status": "aktif"
+  }
+ ],
+ "sumber": [
+  {
+   "judul": "Permendikdasmen Nomor 13 Tahun 2025 tentang Perubahan atas Permendikbudristek Nomor 12 Tahun 2024 tentang Kurikulum pada PAUD, Jenjang Pendidikan Dasar, dan Jenjang Pendidikan Menengah",
+   "url": "https://jdih.kemendikdasmen.go.id/produk-hukum/peraturan-perundang-undangan/peraturan-menteri-pendidikan-dasar-dan-menengah-nomor-13-tahun-2025-tentang-perubahan-atas-peraturan-menteri-pendidikan-kebudayaan-riset-dan-teknologi-nomor-12-tahun-2024-tentang-kurikulum-pada-pendidikan-anak-usia-dini-jenjang-pendidikan-dasar-dan-jenjang-pendidikan-menengah",
+   "bagian": "Lampiran, Struktur Kurikulum, Tabel 1-15",
+   "diakses": "2026-12-15"
+  }
+ ],
+ "aturan": {
+  "SMA_XI_XII": "Sekolah wajib membuka semua mapel wajib dan paling sedikit 7 mapel pilihan; peserta didik memilih 4-5 mapel pilihan (20-25 JP/minggu), boleh ganti paling lambat kelas XI semester 2.",
+  "SMA_X_IPA_IPS": "IPA dan IPS kelas X tidak dipisah menjadi mapel spesifik; sekolah boleh mengajarkan terintegrasi, bergantian per blok, atau paralel.",
+  "SMK_PKL": "PKL dilaksanakan secara blok, 46 JP per minggu."
+ },
+ "jenjang": [
+  {
+   "kode": "SD",
+   "nama": "Sekolah Dasar",
+   "setara": [
+    "MI"
+   ],
+   "kelas_min": 1,
+   "kelas_max": 6,
+   "menit_per_jp": 35
+  },
+  {
+   "kode": "SMP",
+   "nama": "Sekolah Menengah Pertama",
+   "setara": [
+    "MTs"
+   ],
+   "kelas_min": 7,
+   "kelas_max": 9,
+   "menit_per_jp": 40
+  },
+  {
+   "kode": "SMA",
+   "nama": "Sekolah Menengah Atas",
+   "setara": [
+    "MA"
+   ],
+   "kelas_min": 10,
+   "kelas_max": 12,
+   "menit_per_jp": 45
+  },
+  {
+   "kode": "SMK",
+   "nama": "Sekolah Menengah Kejuruan",
+   "setara": [
+    "MAK"
+   ],
+   "kelas_min": 10,
+   "kelas_max": 13,
+   "menit_per_jp": 45
+  }
+ ],
+ "kelas": [
+  {
+   "jenjang": "SD",
+   "kelas": 1,
+   "romawi": "I",
+   "fase": "A",
+   "minggu_per_tahun": 36,
+   "hanya_program_4_tahun": false
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 2,
+   "romawi": "II",
+   "fase": "A",
+   "minggu_per_tahun": 36,
+   "hanya_program_4_tahun": false
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 3,
+   "romawi": "III",
+   "fase": "B",
+   "minggu_per_tahun": 36,
+   "hanya_program_4_tahun": false
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 4,
+   "romawi": "IV",
+   "fase": "B",
+   "minggu_per_tahun": 36,
+   "hanya_program_4_tahun": false
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 5,
+   "romawi": "V",
+   "fase": "C",
+   "minggu_per_tahun": 36,
+   "hanya_program_4_tahun": false
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 6,
+   "romawi": "VI",
+   "fase": "C",
+   "minggu_per_tahun": 32,
+   "hanya_program_4_tahun": false
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 7,
+   "romawi": "VII",
+   "fase": "D",
+   "minggu_per_tahun": 36,
+   "hanya_program_4_tahun": false
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 8,
+   "romawi": "VIII",
+   "fase": "D",
+   "minggu_per_tahun": 36,
+   "hanya_program_4_tahun": false
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 9,
+   "romawi": "IX",
+   "fase": "D",
+   "minggu_per_tahun": 32,
+   "hanya_program_4_tahun": false
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 10,
+   "romawi": "X",
+   "fase": "E",
+   "minggu_per_tahun": 36,
+   "hanya_program_4_tahun": false
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "romawi": "XI",
+   "fase": "F",
+   "minggu_per_tahun": 36,
+   "hanya_program_4_tahun": false
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "romawi": "XII",
+   "fase": "F",
+   "minggu_per_tahun": 32,
+   "hanya_program_4_tahun": false
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 10,
+   "romawi": "X",
+   "fase": "E",
+   "minggu_per_tahun": 36,
+   "hanya_program_4_tahun": false
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 11,
+   "romawi": "XI",
+   "fase": "F",
+   "minggu_per_tahun": 36,
+   "hanya_program_4_tahun": false
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "romawi": "XII",
+   "fase": "F",
+   "minggu_per_tahun": 32,
+   "hanya_program_4_tahun": false
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 13,
+   "romawi": "XIII",
+   "fase": "F",
+   "minggu_per_tahun": 32,
+   "hanya_program_4_tahun": true
+  }
+ ],
+ "mapel": [
+  {
+   "kode": "AGAMA",
+   "nama": "Pendidikan Agama dan Budi Pekerti",
+   "kelompok": "umum",
+   "varian": [
+    {
+     "kode": "ISLAM",
+     "nama": "Pendidikan Agama Islam dan Budi Pekerti"
+    },
+    {
+     "kode": "KRISTEN",
+     "nama": "Pendidikan Agama Kristen dan Budi Pekerti"
+    },
+    {
+     "kode": "KATOLIK",
+     "nama": "Pendidikan Agama Katolik dan Budi Pekerti"
+    },
+    {
+     "kode": "BUDDHA",
+     "nama": "Pendidikan Agama Buddha dan Budi Pekerti"
+    },
+    {
+     "kode": "HINDU",
+     "nama": "Pendidikan Agama Hindu dan Budi Pekerti"
+    },
+    {
+     "kode": "KHONGHUCU",
+     "nama": "Pendidikan Agama Khonghucu dan Budi Pekerti"
+    }
+   ],
+   "catatan": "Diikuti sesuai agama peserta didik."
+  },
+  {
+   "kode": "PP",
+   "nama": "Pendidikan Pancasila",
+   "kelompok": "umum"
+  },
+  {
+   "kode": "BIN",
+   "nama": "Bahasa Indonesia",
+   "kelompok": "umum"
+  },
+  {
+   "kode": "MAT",
+   "nama": "Matematika",
+   "kelompok": "umum"
+  },
+  {
+   "kode": "IPAS",
+   "nama": "Ilmu Pengetahuan Alam dan Sosial",
+   "kelompok": "umum"
+  },
+  {
+   "kode": "IPA",
+   "nama": "Ilmu Pengetahuan Alam",
+   "kelompok": "umum",
+   "catatan": "SMA kelas X: muatan Fisika, Kimia, Biologi dalam satu mapel."
+  },
+  {
+   "kode": "IPS",
+   "nama": "Ilmu Pengetahuan Sosial",
+   "kelompok": "umum",
+   "catatan": "SMA kelas X: muatan Sosiologi, Ekonomi, Sejarah, Geografi dalam satu mapel."
+  },
+  {
+   "kode": "BING",
+   "nama": "Bahasa Inggris",
+   "kelompok": "umum"
+  },
+  {
+   "kode": "PJOK",
+   "nama": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+   "kelompok": "umum"
+  },
+  {
+   "kode": "INF",
+   "nama": "Informatika",
+   "kelompok": "umum"
+  },
+  {
+   "kode": "SB",
+   "nama": "Seni dan Budaya",
+   "kelompok": "umum",
+   "varian": [
+    {
+     "kode": "MUSIK",
+     "nama": "Seni Musik"
+    },
+    {
+     "kode": "RUPA",
+     "nama": "Seni Rupa"
+    },
+    {
+     "kode": "TEATER",
+     "nama": "Seni Teater"
+    },
+    {
+     "kode": "TARI",
+     "nama": "Seni Tari"
+    }
+   ],
+   "catatan": "Sekolah menyediakan minimal 1 jenis seni; peserta didik memilih 1."
+  },
+  {
+   "kode": "SBP",
+   "nama": "Seni, Budaya, dan Prakarya",
+   "kelompok": "umum",
+   "varian": [
+    {
+     "kode": "MUSIK",
+     "nama": "Seni Musik"
+    },
+    {
+     "kode": "RUPA",
+     "nama": "Seni Rupa"
+    },
+    {
+     "kode": "TEATER",
+     "nama": "Seni Teater"
+    },
+    {
+     "kode": "TARI",
+     "nama": "Seni Tari"
+    },
+    {
+     "kode": "BUDIDAYA",
+     "nama": "Prakarya Budi Daya"
+    },
+    {
+     "kode": "KERAJINAN",
+     "nama": "Prakarya Kerajinan"
+    },
+    {
+     "kode": "REKAYASA",
+     "nama": "Prakarya Rekayasa"
+    },
+    {
+     "kode": "PENGOLAHAN",
+     "nama": "Prakarya Pengolahan"
+    }
+   ],
+   "catatan": "Sekolah menyediakan minimal 1 jenis seni atau prakarya; peserta didik memilih 1."
+  },
+  {
+   "kode": "SEJ",
+   "nama": "Sejarah",
+   "kelompok": "umum"
+  },
+  {
+   "kode": "KKA",
+   "nama": "Koding dan Kecerdasan Artifisial",
+   "kelompok": "pilihan",
+   "catatan": "Mapel pilihan, disediakan sesuai sumber daya sekolah."
+  },
+  {
+   "kode": "MULOK",
+   "nama": "Muatan Lokal",
+   "kelompok": "muatan_lokal",
+   "catatan": "Paling banyak 2 JP per minggu; boleh diintegrasikan ke mapel lain atau kokurikuler."
+  },
+  {
+   "kode": "MATL",
+   "nama": "Matematika Tingkat Lanjut",
+   "kelompok": "pilihan"
+  },
+  {
+   "kode": "FIS",
+   "nama": "Fisika",
+   "kelompok": "pilihan"
+  },
+  {
+   "kode": "KIM",
+   "nama": "Kimia",
+   "kelompok": "pilihan"
+  },
+  {
+   "kode": "BIO",
+   "nama": "Biologi",
+   "kelompok": "pilihan"
+  },
+  {
+   "kode": "GEO",
+   "nama": "Geografi",
+   "kelompok": "pilihan"
+  },
+  {
+   "kode": "SEJL",
+   "nama": "Sejarah Tingkat Lanjut",
+   "kelompok": "pilihan"
+  },
+  {
+   "kode": "SOS",
+   "nama": "Sosiologi",
+   "kelompok": "pilihan"
+  },
+  {
+   "kode": "EKO",
+   "nama": "Ekonomi",
+   "kelompok": "pilihan"
+  },
+  {
+   "kode": "ANT",
+   "nama": "Antropologi",
+   "kelompok": "pilihan"
+  },
+  {
+   "kode": "BINL",
+   "nama": "Bahasa Indonesia Tingkat Lanjut",
+   "kelompok": "pilihan"
+  },
+  {
+   "kode": "BINGL",
+   "nama": "Bahasa Inggris Tingkat Lanjut",
+   "kelompok": "pilihan"
+  },
+  {
+   "kode": "BARAB",
+   "nama": "Bahasa Arab",
+   "kelompok": "pilihan"
+  },
+  {
+   "kode": "BJEPANG",
+   "nama": "Bahasa Jepang",
+   "kelompok": "pilihan"
+  },
+  {
+   "kode": "BJERMAN",
+   "nama": "Bahasa Jerman",
+   "kelompok": "pilihan"
+  },
+  {
+   "kode": "BKOREA",
+   "nama": "Bahasa Korea",
+   "kelompok": "pilihan"
+  },
+  {
+   "kode": "BMANDARIN",
+   "nama": "Bahasa Mandarin",
+   "kelompok": "pilihan"
+  },
+  {
+   "kode": "BPRANCIS",
+   "nama": "Bahasa Prancis",
+   "kelompok": "pilihan"
+  },
+  {
+   "kode": "PKWU",
+   "nama": "Prakarya dan Kewirausahaan",
+   "kelompok": "pilihan",
+   "varian": [
+    {
+     "kode": "BUDIDAYA",
+     "nama": "Prakarya Budi Daya"
+    },
+    {
+     "kode": "KERAJINAN",
+     "nama": "Prakarya Kerajinan"
+    },
+    {
+     "kode": "REKAYASA",
+     "nama": "Prakarya Rekayasa"
+    },
+    {
+     "kode": "PENGOLAHAN",
+     "nama": "Prakarya Pengolahan"
+    }
+   ]
+  },
+  {
+   "kode": "PIPAS",
+   "nama": "Projek Ilmu Pengetahuan Alam dan Sosial",
+   "kelompok": "kejuruan",
+   "catatan": "Proporsi IPA/IPS menyesuaikan program keahlian."
+  },
+  {
+   "kode": "DDPK",
+   "nama": "Dasar-Dasar Program Keahlian",
+   "kelompok": "kejuruan",
+   "catatan": "Nama mapel menyesuaikan program keahlian (lihat program_smk)."
+  },
+  {
+   "kode": "KK",
+   "nama": "Konsentrasi Keahlian",
+   "kelompok": "kejuruan",
+   "catatan": "Nama mapel menyesuaikan konsentrasi keahlian (lihat program_smk)."
+  },
+  {
+   "kode": "KIK",
+   "nama": "Kreativitas, Inovasi, dan Kewirausahaan",
+   "kelompok": "kejuruan"
+  },
+  {
+   "kode": "PKL",
+   "nama": "Praktik Kerja Lapangan",
+   "kelompok": "kejuruan",
+   "catatan": "Program 3 tahun: min. 1 semester/16 minggu. Program 4 tahun: min. 10 bulan/26 minggu."
+  },
+  {
+   "kode": "MPIL",
+   "nama": "Mata Pelajaran Pilihan (SMK)",
+   "kelompok": "kejuruan",
+   "catatan": "Slot mapel yang dipilih peserta didik; KKA dapat menjadi salah satunya."
+  }
+ ],
+ "alias": {
+  "PAI": "AGAMA",
+  "PRK": "SBP",
+  "PKK": "KIK"
+ },
+ "penawaran": [
+  {
+   "jenjang": "SD",
+   "kelas": 1,
+   "mapel": "AGAMA",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 1,
+   "mapel": "PP",
+   "status": "wajib",
+   "jp_intrakurikuler": 144,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 1,
+   "mapel": "BIN",
+   "status": "wajib",
+   "jp_intrakurikuler": 252,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 1,
+   "mapel": "MAT",
+   "status": "wajib",
+   "jp_intrakurikuler": 144,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 1,
+   "mapel": "PJOK",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 1,
+   "mapel": "SB",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 1,
+   "mapel": "MULOK",
+   "status": "muatan_lokal",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 2,
+   "mapel": "AGAMA",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 2,
+   "mapel": "PP",
+   "status": "wajib",
+   "jp_intrakurikuler": 144,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 2,
+   "mapel": "BIN",
+   "status": "wajib",
+   "jp_intrakurikuler": 288,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 2,
+   "mapel": "MAT",
+   "status": "wajib",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 2,
+   "mapel": "PJOK",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 2,
+   "mapel": "SB",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 2,
+   "mapel": "MULOK",
+   "status": "muatan_lokal",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 3,
+   "mapel": "AGAMA",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 3,
+   "mapel": "PP",
+   "status": "wajib",
+   "jp_intrakurikuler": 144,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 3,
+   "mapel": "BIN",
+   "status": "wajib",
+   "jp_intrakurikuler": 216,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 3,
+   "mapel": "MAT",
+   "status": "wajib",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 3,
+   "mapel": "IPAS",
+   "status": "wajib",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 3,
+   "mapel": "PJOK",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 3,
+   "mapel": "SB",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 3,
+   "mapel": "BING",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 3,
+   "mapel": "MULOK",
+   "status": "muatan_lokal",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 4,
+   "mapel": "AGAMA",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 4,
+   "mapel": "PP",
+   "status": "wajib",
+   "jp_intrakurikuler": 144,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 4,
+   "mapel": "BIN",
+   "status": "wajib",
+   "jp_intrakurikuler": 216,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 4,
+   "mapel": "MAT",
+   "status": "wajib",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 4,
+   "mapel": "IPAS",
+   "status": "wajib",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 4,
+   "mapel": "PJOK",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 4,
+   "mapel": "SB",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 4,
+   "mapel": "BING",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 4,
+   "mapel": "MULOK",
+   "status": "muatan_lokal",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 5,
+   "mapel": "AGAMA",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 5,
+   "mapel": "PP",
+   "status": "wajib",
+   "jp_intrakurikuler": 144,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 5,
+   "mapel": "BIN",
+   "status": "wajib",
+   "jp_intrakurikuler": 216,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 5,
+   "mapel": "MAT",
+   "status": "wajib",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 5,
+   "mapel": "IPAS",
+   "status": "wajib",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 5,
+   "mapel": "PJOK",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 5,
+   "mapel": "SB",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 5,
+   "mapel": "BING",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 5,
+   "mapel": "MULOK",
+   "status": "muatan_lokal",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 5,
+   "mapel": "KKA",
+   "status": "pilihan",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 6,
+   "mapel": "AGAMA",
+   "status": "wajib",
+   "jp_intrakurikuler": 96,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 6,
+   "mapel": "PP",
+   "status": "wajib",
+   "jp_intrakurikuler": 128,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 6,
+   "mapel": "BIN",
+   "status": "wajib",
+   "jp_intrakurikuler": 192,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 6,
+   "mapel": "MAT",
+   "status": "wajib",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 6,
+   "mapel": "IPAS",
+   "status": "wajib",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 6,
+   "mapel": "PJOK",
+   "status": "wajib",
+   "jp_intrakurikuler": 96,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 6,
+   "mapel": "SB",
+   "status": "wajib",
+   "jp_intrakurikuler": 96,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 6,
+   "mapel": "BING",
+   "status": "wajib",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 6,
+   "mapel": "KKA",
+   "status": "pilihan",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SD",
+   "kelas": 6,
+   "mapel": "MULOK",
+   "status": "muatan_lokal",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 7,
+   "mapel": "AGAMA",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 7,
+   "mapel": "PP",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 7,
+   "mapel": "BIN",
+   "status": "wajib",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 7,
+   "mapel": "MAT",
+   "status": "wajib",
+   "jp_intrakurikuler": 144,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 7,
+   "mapel": "IPA",
+   "status": "wajib",
+   "jp_intrakurikuler": 144,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 7,
+   "mapel": "IPS",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 7,
+   "mapel": "BING",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 7,
+   "mapel": "PJOK",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 7,
+   "mapel": "INF",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 7,
+   "mapel": "SBP",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 7,
+   "mapel": "KKA",
+   "status": "pilihan",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 7,
+   "mapel": "MULOK",
+   "status": "muatan_lokal",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 8,
+   "mapel": "AGAMA",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 8,
+   "mapel": "PP",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 8,
+   "mapel": "BIN",
+   "status": "wajib",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 8,
+   "mapel": "MAT",
+   "status": "wajib",
+   "jp_intrakurikuler": 144,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 8,
+   "mapel": "IPA",
+   "status": "wajib",
+   "jp_intrakurikuler": 144,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 8,
+   "mapel": "IPS",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 8,
+   "mapel": "BING",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 8,
+   "mapel": "PJOK",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 8,
+   "mapel": "INF",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 8,
+   "mapel": "SBP",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 8,
+   "mapel": "KKA",
+   "status": "pilihan",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 8,
+   "mapel": "MULOK",
+   "status": "muatan_lokal",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 9,
+   "mapel": "AGAMA",
+   "status": "wajib",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 9,
+   "mapel": "PP",
+   "status": "wajib",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 9,
+   "mapel": "BIN",
+   "status": "wajib",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 9,
+   "mapel": "MAT",
+   "status": "wajib",
+   "jp_intrakurikuler": 128,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 9,
+   "mapel": "IPA",
+   "status": "wajib",
+   "jp_intrakurikuler": 128,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 9,
+   "mapel": "IPS",
+   "status": "wajib",
+   "jp_intrakurikuler": 96,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 9,
+   "mapel": "BING",
+   "status": "wajib",
+   "jp_intrakurikuler": 96,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 9,
+   "mapel": "PJOK",
+   "status": "wajib",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 9,
+   "mapel": "INF",
+   "status": "wajib",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 9,
+   "mapel": "SBP",
+   "status": "wajib",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 9,
+   "mapel": "KKA",
+   "status": "pilihan",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMP",
+   "kelas": 9,
+   "mapel": "MULOK",
+   "status": "muatan_lokal",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 10,
+   "mapel": "AGAMA",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 10,
+   "mapel": "PP",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 10,
+   "mapel": "BIN",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 10,
+   "mapel": "MAT",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 10,
+   "mapel": "IPA",
+   "status": "wajib",
+   "jp_intrakurikuler": 216,
+   "jp_kokurikuler": 108,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 10,
+   "mapel": "IPS",
+   "status": "wajib",
+   "jp_intrakurikuler": 288,
+   "jp_kokurikuler": 144,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 10,
+   "mapel": "BING",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 10,
+   "mapel": "PJOK",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 10,
+   "mapel": "INF",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 10,
+   "mapel": "SBP",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 10,
+   "mapel": "KKA",
+   "status": "pilihan",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 10,
+   "mapel": "MULOK",
+   "status": "muatan_lokal",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "AGAMA",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "PP",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "BIN",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "MAT",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "BING",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "PJOK",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "SEJ",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "SB",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "MATL",
+   "status": "pilihan",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "FIS",
+   "status": "pilihan",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "KIM",
+   "status": "pilihan",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "BIO",
+   "status": "pilihan",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "GEO",
+   "status": "pilihan",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "SEJL",
+   "status": "pilihan",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "SOS",
+   "status": "pilihan",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "EKO",
+   "status": "pilihan",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "BINL",
+   "status": "pilihan",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "BINGL",
+   "status": "pilihan",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "BARAB",
+   "status": "pilihan",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "BJEPANG",
+   "status": "pilihan",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "BJERMAN",
+   "status": "pilihan",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "BKOREA",
+   "status": "pilihan",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "BMANDARIN",
+   "status": "pilihan",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "BPRANCIS",
+   "status": "pilihan",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "ANT",
+   "status": "pilihan",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "INF",
+   "status": "pilihan",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "KKA",
+   "status": "pilihan",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "PKWU",
+   "status": "pilihan",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 11,
+   "mapel": "MULOK",
+   "status": "muatan_lokal",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "AGAMA",
+   "status": "wajib",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "PP",
+   "status": "wajib",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "BIN",
+   "status": "wajib",
+   "jp_intrakurikuler": 96,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "MAT",
+   "status": "wajib",
+   "jp_intrakurikuler": 96,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "BING",
+   "status": "wajib",
+   "jp_intrakurikuler": 96,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "SB",
+   "status": "wajib",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "PJOK",
+   "status": "wajib",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 32,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "SEJ",
+   "status": "wajib",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "MATL",
+   "status": "pilihan",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "FIS",
+   "status": "pilihan",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "KIM",
+   "status": "pilihan",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "BIO",
+   "status": "pilihan",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "GEO",
+   "status": "pilihan",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "SEJL",
+   "status": "pilihan",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "SOS",
+   "status": "pilihan",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "EKO",
+   "status": "pilihan",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "BINL",
+   "status": "pilihan",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "BINGL",
+   "status": "pilihan",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "BARAB",
+   "status": "pilihan",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "BJEPANG",
+   "status": "pilihan",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "BJERMAN",
+   "status": "pilihan",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "BKOREA",
+   "status": "pilihan",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "BMANDARIN",
+   "status": "pilihan",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "BPRANCIS",
+   "status": "pilihan",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "ANT",
+   "status": "pilihan",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "INF",
+   "status": "pilihan",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "KKA",
+   "status": "pilihan",
+   "jp_intrakurikuler": 160,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "PKWU",
+   "status": "pilihan",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMA",
+   "kelas": 12,
+   "mapel": "MULOK",
+   "status": "muatan_lokal",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 10,
+   "mapel": "AGAMA",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 10,
+   "mapel": "PP",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 10,
+   "mapel": "BIN",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 10,
+   "mapel": "PJOK",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 10,
+   "mapel": "SEJ",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 10,
+   "mapel": "SB",
+   "status": "wajib",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 10,
+   "mapel": "MAT",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 10,
+   "mapel": "BING",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 10,
+   "mapel": "INF",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 10,
+   "mapel": "PIPAS",
+   "status": "wajib",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 10,
+   "mapel": "DDPK",
+   "status": "wajib",
+   "jp_intrakurikuler": 432,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 10,
+   "mapel": "KKA",
+   "status": "pilihan",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 10,
+   "mapel": "MULOK",
+   "status": "muatan_lokal",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 11,
+   "mapel": "AGAMA",
+   "status": "wajib",
+   "jp_intrakurikuler": 90,
+   "jp_kokurikuler": 18,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 11,
+   "mapel": "PP",
+   "status": "wajib",
+   "jp_intrakurikuler": 54,
+   "jp_kokurikuler": 18,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 11,
+   "mapel": "BIN",
+   "status": "wajib",
+   "jp_intrakurikuler": 90,
+   "jp_kokurikuler": 18,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 11,
+   "mapel": "PJOK",
+   "status": "wajib",
+   "jp_intrakurikuler": 54,
+   "jp_kokurikuler": 18,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 11,
+   "mapel": "SEJ",
+   "status": "wajib",
+   "jp_intrakurikuler": 54,
+   "jp_kokurikuler": 18,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 11,
+   "mapel": "MAT",
+   "status": "wajib",
+   "jp_intrakurikuler": 90,
+   "jp_kokurikuler": 18,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 11,
+   "mapel": "BING",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 11,
+   "mapel": "KK",
+   "status": "wajib",
+   "jp_intrakurikuler": 648,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 11,
+   "mapel": "KIK",
+   "status": "wajib",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 11,
+   "mapel": "MPIL",
+   "status": "wajib",
+   "jp_intrakurikuler": 144,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 11,
+   "mapel": "MULOK",
+   "status": "muatan_lokal",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "AGAMA",
+   "status": "wajib",
+   "jp_intrakurikuler": 32,
+   "jp_kokurikuler": 16,
+   "program_tahun": 3,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "PP",
+   "status": "wajib",
+   "jp_intrakurikuler": 32,
+   "jp_kokurikuler": 0,
+   "program_tahun": 3,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "BIN",
+   "status": "wajib",
+   "jp_intrakurikuler": 32,
+   "jp_kokurikuler": 16,
+   "program_tahun": 3,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "MAT",
+   "status": "wajib",
+   "jp_intrakurikuler": 48,
+   "jp_kokurikuler": 0,
+   "program_tahun": 3,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "BING",
+   "status": "wajib",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 0,
+   "program_tahun": 3,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "KK",
+   "status": "wajib",
+   "jp_intrakurikuler": 352,
+   "jp_kokurikuler": 0,
+   "program_tahun": 3,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "KIK",
+   "status": "wajib",
+   "jp_intrakurikuler": 80,
+   "jp_kokurikuler": 0,
+   "program_tahun": 3,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "PKL",
+   "status": "wajib",
+   "jp_intrakurikuler": 736,
+   "jp_kokurikuler": 0,
+   "program_tahun": 3,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "MPIL",
+   "status": "wajib",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 0,
+   "program_tahun": 3,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "MULOK",
+   "status": "muatan_lokal",
+   "jp_intrakurikuler": 32,
+   "jp_kokurikuler": 0,
+   "program_tahun": 3,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "AGAMA",
+   "status": "wajib",
+   "jp_intrakurikuler": 90,
+   "jp_kokurikuler": 18,
+   "program_tahun": 4,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "PP",
+   "status": "wajib",
+   "jp_intrakurikuler": 54,
+   "jp_kokurikuler": 18,
+   "program_tahun": 4,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "BIN",
+   "status": "wajib",
+   "jp_intrakurikuler": 90,
+   "jp_kokurikuler": 18,
+   "program_tahun": 4,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "PJOK",
+   "status": "wajib",
+   "jp_intrakurikuler": 54,
+   "jp_kokurikuler": 18,
+   "program_tahun": 4,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "SEJ",
+   "status": "wajib",
+   "jp_intrakurikuler": 54,
+   "jp_kokurikuler": 18,
+   "program_tahun": 4,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "MAT",
+   "status": "wajib",
+   "jp_intrakurikuler": 90,
+   "jp_kokurikuler": 18,
+   "program_tahun": 4,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "BING",
+   "status": "wajib",
+   "jp_intrakurikuler": 108,
+   "jp_kokurikuler": 36,
+   "program_tahun": 4,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "KK",
+   "status": "wajib",
+   "jp_intrakurikuler": 648,
+   "jp_kokurikuler": 0,
+   "program_tahun": 4,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "KIK",
+   "status": "wajib",
+   "jp_intrakurikuler": 180,
+   "jp_kokurikuler": 0,
+   "program_tahun": 4,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "MPIL",
+   "status": "wajib",
+   "jp_intrakurikuler": 144,
+   "jp_kokurikuler": 0,
+   "program_tahun": 4,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 12,
+   "mapel": "MULOK",
+   "status": "muatan_lokal",
+   "jp_intrakurikuler": 72,
+   "jp_kokurikuler": 0,
+   "program_tahun": 4,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 13,
+   "mapel": "MAT",
+   "status": "wajib",
+   "jp_intrakurikuler": 64,
+   "jp_kokurikuler": 0,
+   "program_tahun": 4,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 13,
+   "mapel": "BING",
+   "status": "wajib",
+   "jp_intrakurikuler": 192,
+   "jp_kokurikuler": 0,
+   "program_tahun": 4,
+   "versi_kurikulum": "KM-2025"
+  },
+  {
+   "jenjang": "SMK",
+   "kelas": 13,
+   "mapel": "PKL",
+   "status": "wajib",
+   "jp_intrakurikuler": 1216,
+   "jp_kokurikuler": 0,
+   "program_tahun": 4,
+   "versi_kurikulum": "KM-2025"
+  }
+ ],
+ "program_smk": [
+  {
+   "kode": "TJKT",
+   "nama": "Teknik Jaringan Komputer dan Telekomunikasi",
+   "bidang": "Teknologi Informasi",
+   "lama_tahun": 3,
+   "dasar": {
+    "kode_mapel": "DDTJKT",
+    "nama": "Dasar-Dasar Teknik Jaringan Komputer dan Telekomunikasi"
+   },
+   "konsentrasi": [
+    {
+     "kode": "TKJ",
+     "kode_mapel": "KKTJKT",
+     "nama": "Teknik Komputer dan Jaringan"
+    }
+   ]
+  },
+  {
+   "kode": "PPLG",
+   "nama": "Pengembangan Perangkat Lunak dan Gim",
+   "bidang": "Teknologi Informasi",
+   "lama_tahun": 3,
+   "dasar": {
+    "kode_mapel": "DDPPLG",
+    "nama": "Dasar-Dasar Pengembangan Perangkat Lunak dan Gim"
+   },
+   "konsentrasi": [
+    {
+     "kode": "RPL",
+     "kode_mapel": "KKRPL",
+     "nama": "Rekayasa Perangkat Lunak"
+    }
+   ]
+  },
+  {
+   "kode": "AKL",
+   "nama": "Akuntansi dan Keuangan Lembaga",
+   "bidang": "Bisnis dan Manajemen",
+   "lama_tahun": 3,
+   "dasar": {
+    "kode_mapel": "DDAKL",
+    "nama": "Dasar-Dasar Akuntansi dan Keuangan Lembaga"
+   },
+   "konsentrasi": [
+    {
+     "kode": "AK",
+     "kode_mapel": "KKAKL",
+     "nama": "Akuntansi"
+    }
+   ]
+  },
+  {
+   "kode": "TKI",
+   "nama": "Teknik Kimia Industri",
+   "bidang": "Teknologi Manufaktur dan Rekayasa",
+   "lama_tahun": 4,
+   "dasar": {
+    "kode_mapel": "DDTKI",
+    "nama": "Dasar-Dasar Teknik Kimia"
+   },
+   "konsentrasi": [
+    {
+     "kode": "TKI",
+     "kode_mapel": "KKTKI",
+     "nama": "Teknik Kimia Industri"
+    }
+   ]
+  }
+ ]
+}

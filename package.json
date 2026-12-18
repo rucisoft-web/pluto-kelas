@@ -1,0 +1,28 @@
+{
+  "$schema": "https://www.schemastore.org/package.json",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vue-tsc --noEmit && vite build",
+    "build:fast": "vite build",
+    "dev": "vite",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.1",
+    "concurrently": "^10.0.3",
+    "laravel-vite-plugin": "^3.1",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.0",
+    "vue-tsc": "^3.4.1"
+  },
+  "optionalDependencies": {
+    "@laravel/multiplex": "^0.4.1"
+  },
+  "dependencies": {
+    "vue": "^3.5.47",
+    "vue-router": "^4.6.5",
+    "jszip": "^3.10.1"
+  },
+  "name": "pluto-kelas"
+}
